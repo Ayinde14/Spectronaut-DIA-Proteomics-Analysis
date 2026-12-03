@@ -1,0 +1,14 @@
+{
+    "source": "Clinical Spectronaut SNE",
+    "sne_size_bytes": 36258903598,
+    "clinical_runs": 55,
+    "peptide_records_examined": 17,
+    "structurally_consistent_fragment_entries": 53,
+    "correlation_first_component_mz": 0.1346,
+    "correlation_first_component_intensity": 0.053,
+    "correlation_second_component_annotation_score": -0.2231,
+    "quantitative_abundance_confirmed": false,
+    "fasta_records_previously_identified": 20405,
+    "fasta_filename": "uniprot-Homo sapiens-9606-2023.2.1.fasta",
+    "next_investigation": "Identify the meaning of the two 16-bit binary components"
+}

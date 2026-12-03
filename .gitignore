@@ -1,0 +1,21 @@
+# Large and confidential source data
+*.sne
+*.tar
+*.fasta
+*.fastq
+*.raw
+*.bin
+*.tdf
+
+# Private clinical and QC information
+Master_Sample_Mapping_Audit.csv
+Master_Sample_Mapping_Audit.xlsx
+*clinical*
+*patient*
+*sample_mapping*
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/
+.ipynb_checkpoints/

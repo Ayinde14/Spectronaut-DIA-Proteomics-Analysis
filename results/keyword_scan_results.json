@@ -1,0 +1,16 @@
+{
+    "signature": "clinical_sne_20230913_090043_v1",
+    "file_size": 36258903598,
+    "position": 36258903598,
+    "counts": {
+        "MaxLFQ": 7,
+        "Protein Quantity": 0,
+        "Precursor Quantity": 0,
+        "Peptide Quantity": 0,
+        "Intensity": 12,
+        "Abundance": 6,
+        "Quantification": 50,
+        "Normalization": 14,
+        "Protein Group": 13
+    }
+}
